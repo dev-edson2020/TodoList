@@ -195,3 +195,4 @@ C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList\obj\Debug\net9.0\refint\
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList\obj\Debug\net9.0\TodoList.pdb
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList\obj\Debug\net9.0\TodoList.genruntimeconfig.cache
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList\obj\Debug\net9.0\ref\TodoList.dll
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList\obj\Debug\net9.0\TodoList.sourcelink.json

@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "TodoList.Client",
   "resources": {
-    "hash": "sha256-nXLQIL5lKa5Nozx4e0ARDxDRqfs/RGS+UIVMvvCMKws=",
+    "hash": "sha256-5pspApsupuqz1j2SW7MW+eYLY/zZ7jh8qPCII/6v3nE=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Authorization.z6jo10m0rd.wasm": "Microsoft.AspNetCore.Authorization.wasm",
       "Microsoft.AspNetCore.Components.65wbz7t8mt.wasm": "Microsoft.AspNetCore.Components.wasm",
@@ -204,8 +204,8 @@
       "icudt_CJK.tjcz0u77k5.dat": "icudt_CJK.dat",
       "icudt_EFIGS.tptq2av103.dat": "icudt_EFIGS.dat",
       "icudt_no_CJK.lfu7j35m59.dat": "icudt_no_CJK.dat",
-      "TodoList.Client.932c09m7fu.wasm": "TodoList.Client.wasm",
-      "TodoList.Client.kjnef0qkij.pdb": "TodoList.Client.pdb"
+      "TodoList.Client.l38horpqvp.wasm": "TodoList.Client.wasm",
+      "TodoList.Client.tqbqw61y2j.pdb": "TodoList.Client.pdb"
     },
     "jsModuleNative": {
       "dotnet.native.9ih887ebfz.js": "sha256-oS7IRiQoVt9ThQ7Y2UM3XoeY0JqPD02cg9IvRdufn2w="
@@ -418,10 +418,10 @@
       "WindowsBase.vy2l5u79y6.wasm": "sha256-ufB9Mo5joMyUs3DzXWWBFFIZNEVrt6h9N5stYB6Oln4=",
       "mscorlib.xd6mv31d55.wasm": "sha256-1YSLR2eZt3ceALFV//vZUF2AloxVil3VlrW1zZYPSEI=",
       "netstandard.kaml52uspo.wasm": "sha256-HLEwBpLfzKw2/zGSVzHzFJxznCkt/WIjahrziiMrOpA=",
-      "TodoList.Client.932c09m7fu.wasm": "sha256-lXmORRhFce0nFccAJsqX1wKTromXW4Ij1NsloyLl+AQ="
+      "TodoList.Client.l38horpqvp.wasm": "sha256-v0hPiGTLyq3kE5s717n9l5gy+4pmFTLr//uyeGdLt6E="
     },
     "pdb": {
-      "TodoList.Client.kjnef0qkij.pdb": "sha256-UIISVNU/ZoC9NHDdjzrKhGFcQk3jrGvjhl9I81jEEZg="
+      "TodoList.Client.tqbqw61y2j.pdb": "sha256-9UUYdHx+VFc8UBJlxLKgIDpzW6rF0xTGXvYpUjd13W0="
     }
   },
   "cacheBootResources": true,

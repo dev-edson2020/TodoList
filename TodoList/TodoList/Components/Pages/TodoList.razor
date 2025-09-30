@@ -1,6 +1,83 @@
 ﻿@page "/todolist"
-<h3>Nova Tarefa</h3>
+@using global::TodoList.Enums
+@using global::TodoList.Models
+@using MudBlazor
+
+<MudStack Direction="Row" JustifyContent="SpaceBetween" Class="mb-4">
+  <MudText Typo="Typo.h4" GutterBottom="true">Lista de Tarefas</MudText>
+  <MudButton Variant="Variant.Filled" Color="Color.Primary" StartIcon="@Icons.Material.Filled.Refresh">
+    Recarregar
+  </MudButton>
+</MudStack>
+
+
+
+<MudTable T="Todo" Items="@elements" Hover="true" Breakpoint="Breakpoint.Sm">
+  <HeaderContent>
+    <MudTh>Concluída</MudTh>
+    <MudTh>ID</MudTh>
+    <MudTh>Data de Criação</MudTh>
+    <MudTh>Título</MudTh>
+    <MudTh>Descrição</MudTh>
+    <MudTh>Prioridade</MudTh>
+    <MudTh>Status</MudTh>
+    <MudTh>Data Concluída</MudTh>
+    <MudTh>Categoria</MudTh>
+    <MudTh>Ações</MudTh>
+  </HeaderContent>
+  <RowTemplate>
+    <MudTd DataLabel="Concluída">
+      <MudCheckBox T="bool" @bind-Checked="@context.Done" Disabled="true" />
+    </MudTd>
+    <MudTd DataLabel="ID">@context.Id</MudTd>
+    <MudTd DataLabel="Data de Criação">@context.CreationDate.ToString("dd/MM/yyyy")</MudTd>
+    <MudTd DataLabel="Título">@context.Title</MudTd>
+    <MudTd DataLabel="Descrição">@context.Description</MudTd>
+    <MudTd DataLabel="Prioridade">@context.Priority</MudTd>
+    <MudTd DataLabel="Status">@((context.Done) ? "Concluída" : "Pendente")</MudTd>
+    <MudTd DataLabel="Data Concluída">@context.DoneDate?.ToString("dd/MM/yyyy")</MudTd>
+    <MudTd DataLabel="Categoria">@context.Category?.Name</MudTd>
+    <MudTd DataLabel="Ações">
+
+      <MudTd>      
+          <MudIconButton Color="Color.Info" Icon="@Icons.Material.Filled.Edit" Size="Size.Small" />
+          <MudIconButton Color="Color.Error" Icon="@Icons.Material.Filled.Delete" Size="Size.Small" />      
+      </MudTd>
+
+
+    </MudTd>
+  </RowTemplate>
+</MudTable>
+
 
 @code {
+  private List<Todo> elements = new();
 
+  protected override void OnInitialized()
+  {
+    elements = new List<Todo>
+{
+new Todo
+{
+Id = 1,
+Title = "Teste",
+Description = "Descrição",
+Priority = TodoPriority.Urgent,
+Done = false,
+CreationDate = DateTime.Now,
+Category = new Category { Name = "Trabalho" }
+},
+new Todo
+{
+Id = 2,
+Title = "Outra tarefa",
+Description = "Descrição 2",
+Priority = TodoPriority.Important,
+Done = true,
+CreationDate = DateTime.Now,
+DoneDate = DateTime.Now,
+Category = new Category { Name = "Pessoal" }
+}
+};
+  }
 }

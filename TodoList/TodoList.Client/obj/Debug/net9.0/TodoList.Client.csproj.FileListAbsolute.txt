@@ -202,8 +202,6 @@ C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_CJK.tjcz0u77k5.dat
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_EFIGS.tptq2av103.dat
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_no_CJK.lfu7j35m59.dat
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.932c09m7fu.wasm
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.kjnef0qkij.pdb
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\blazor.boot.json
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\blazor.webassembly.js.gz
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\Microsoft.AspNetCore.Authorization.z6jo10m0rd.wasm.gz
@@ -409,8 +407,6 @@ C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_CJK.tjcz0u77k5.dat.gz
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_EFIGS.tptq2av103.dat.gz
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_no_CJK.lfu7j35m59.dat.gz
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.932c09m7fu.wasm.gz
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.kjnef0qkij.pdb.gz
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\blazor.boot.json.gz
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\TodoList.Client.staticwebassets.runtime.json
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\TodoList.Client.staticwebassets.endpoints.json
@@ -1035,9 +1031,6 @@ C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\xsgjxc59ps-tjcz0u77k5.gz
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\7uayut5mu8-tptq2av103.gz
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\ehtpsyd1cw-lfu7j35m59.gz
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\09r5gthd8v-932c09m7fu.gz
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\ap1i1hs1ge-kjnef0qkij.gz
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\bx6fj19msk-1npminssc8.gz
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\staticwebassets.build.json.cache
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\staticwebassets.development.json
@@ -1047,3 +1040,11 @@ C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\refint\TodoList.Client.dll
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\TodoList.Client.pdb
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\ref\TodoList.Client.dll
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.l38horpqvp.wasm
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.tqbqw61y2j.pdb
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.l38horpqvp.wasm.gz
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.tqbqw61y2j.pdb.gz
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\TodoList.Client.sourcelink.json
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\09r5gthd8v-l38horpqvp.gz
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\ap1i1hs1ge-tqbqw61y2j.gz
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\bx6fj19msk-ow4ttqvo3p.gz
