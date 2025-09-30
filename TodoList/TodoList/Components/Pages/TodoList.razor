@@ -5,28 +5,32 @@
 
 <MudStack Direction="Row" JustifyContent="SpaceBetween" Class="mb-4">
   <MudText Typo="Typo.h4" GutterBottom="true">Lista de Tarefas</MudText>
-  <MudButton Variant="Variant.Filled" Color="Color.Primary" StartIcon="@Icons.Material.Filled.Refresh">
+  <MudButton Variant="Variant.Filled" Color="Color.Primary" StartIcon="@Icons.Material.Filled.Refresh"
+    OnClick="ReloadTasks">
     Recarregar
   </MudButton>
 </MudStack>
 
 
 
-<MudTable T="Todo" Items="@elements" Hover="true" Breakpoint="Breakpoint.Sm">
-  <HeaderContent>
-    <MudTh>Concluída</MudTh>
-    <MudTh>ID</MudTh>
-    <MudTh>Data de Criação</MudTh>
-    <MudTh>Título</MudTh>
-    <MudTh>Descrição</MudTh>
-    <MudTh>Prioridade</MudTh>
-    <MudTh>Status</MudTh>
-    <MudTh>Data Concluída</MudTh>
-    <MudTh>Categoria</MudTh>
-    <MudTh>Ações</MudTh>
-  </HeaderContent>
+
+
+<MudTable T="Todo" Items="@elements" Hover="true" Breakpoint="Breakpoint.Sm" Elevation="1">
+    <HeaderContent>
+        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Concluída</MudTh>
+        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">ID</MudTh>
+        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Data de Criação</MudTh>
+        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Título</MudTh>
+        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Descrição</MudTh>
+        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Prioridade</MudTh>
+        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Status</MudTh>
+        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Ações</MudTh>
+    </HeaderContent>
+
+
+
   <RowTemplate>
-    <MudTd DataLabel="Concluída">
+    <MudTd DataLabel="Concluída" Align="Align.Center">
       <MudCheckBox T="bool" @bind-Checked="@context.Done" Disabled="true" />
     </MudTd>
     <MudTd DataLabel="ID">@context.Id</MudTd>
@@ -34,26 +38,33 @@
     <MudTd DataLabel="Título">@context.Title</MudTd>
     <MudTd DataLabel="Descrição">@context.Description</MudTd>
     <MudTd DataLabel="Prioridade">@context.Priority</MudTd>
-    <MudTd DataLabel="Status">@((context.Done) ? "Concluída" : "Pendente")</MudTd>
-    <MudTd DataLabel="Data Concluída">@context.DoneDate?.ToString("dd/MM/yyyy")</MudTd>
-    <MudTd DataLabel="Categoria">@context.Category?.Name</MudTd>
-    <MudTd DataLabel="Ações">
-
-      <MudTd>      
-          <MudIconButton Color="Color.Info" Icon="@Icons.Material.Filled.Edit" Size="Size.Small" />
-          <MudIconButton Color="Color.Error" Icon="@Icons.Material.Filled.Delete" Size="Size.Small" />      
-      </MudTd>
+    <MudTd DataLabel="Status" Align="Align.Center">
+      <MudText Color="@((context.Done) ? Color.Success : Color.Warning)">
+        @((context.Done) ? "Concluída" : "Pendente")
+      </MudText>
+    </MudTd>
 
 
+    <MudTd DataLabel="Ações" Align="Align.Center">
+      <MudStack Direction="Row" Spacing="1">
+        <MudIconButton Color="Color.Info" Icon="@Icons.Material.Filled.Edit" Size="Size.Small"
+          OnClick="() => EditTodo(context)" />
+        <MudIconButton Color="Color.Error" Icon="@Icons.Material.Filled.Delete" Size="Size.Small"
+          OnClick="() => DeleteTodo(context)" />
+      </MudStack>
     </MudTd>
   </RowTemplate>
 </MudTable>
-
 
 @code {
   private List<Todo> elements = new();
 
   protected override void OnInitialized()
+  {
+    LoadTasks();
+  }
+
+  private void LoadTasks()
   {
     elements = new List<Todo>
 {
@@ -77,7 +88,46 @@ Done = true,
 CreationDate = DateTime.Now,
 DoneDate = DateTime.Now,
 Category = new Category { Name = "Pessoal" }
+},
+new Todo
+{
+Id = 3,
+Title = "Outra tarefa",
+Description = "Descrição 2",
+Priority = TodoPriority.Important,
+Done = true,
+CreationDate = DateTime.Now,
+DoneDate = DateTime.Now,
+Category = new Category { Name = "Pessoal" }
+},
+new Todo
+{
+Id = 4,
+Title = "Outra tarefa",
+Description = "Descrição 2",
+Priority = TodoPriority.Important,
+Done = true,
+CreationDate = DateTime.Now,
+DoneDate = DateTime.Now,
+Category = new Category { Name = "Pessoal" }
 }
 };
+  }
+
+  private void ReloadTasks()
+  {
+    LoadTasks();
+  }
+
+  private void EditTodo(Todo todo)
+  {
+    // Aqui você pode abrir um MudDialog ou preencher um formulário para edição
+    Console.WriteLine($"Editar tarefa: {todo.Title}");
+  }
+
+  private void DeleteTodo(Todo todo)
+  {
+    if (elements.Contains(todo))
+      elements.Remove(todo);
   }
 }
