@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\edson.meira\\Desktop\\TodoList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{353860D3-652F-4345-A7FE-0724823181DA}|TodoList\\TodoList\\TodoList.csproj|c:\\users\\edson.meira\\desktop\\todolist\\todolist\\todolist\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{353860D3-652F-4345-A7FE-0724823181DA}|TodoList\\TodoList\\TodoList.csproj|solutionrelative:todolist\\todolist\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353860D3-652F-4345-A7FE-0724823181DA}|TodoList\\TodoList\\TodoList.csproj|c:\\users\\edson.meira\\desktop\\todolist\\todolist\\todolist\\components\\pages\\todolist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{353860D3-652F-4345-A7FE-0724823181DA}|TodoList\\TodoList\\TodoList.csproj|solutionrelative:todolist\\todolist\\components\\pages\\todolist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353860D3-652F-4345-A7FE-0724823181DA}|TodoList\\TodoList\\TodoList.csproj|c:\\users\\edson.meira\\desktop\\todolist\\todolist\\todolist\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{353860D3-652F-4345-A7FE-0724823181DA}|TodoList\\TodoList\\TodoList.csproj|solutionrelative:todolist\\todolist\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353860D3-652F-4345-A7FE-0724823181DA}|TodoList\\TodoList\\TodoList.csproj|c:\\users\\edson.meira\\desktop\\todolist\\todolist\\todolist\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353860D3-652F-4345-A7FE-0724823181DA}|TodoList\\TodoList\\TodoList.csproj|solutionrelative:todolist\\todolist\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Todo.cs",
+              "DocumentMoniker": "C:\\Users\\edson.meira\\Desktop\\TodoList\\TodoList\\TodoList\\Models\\Todo.cs",
+              "RelativeDocumentMoniker": "TodoList\\TodoList\\Models\\Todo.cs",
+              "ToolTip": "C:\\Users\\edson.meira\\Desktop\\TodoList\\TodoList\\TodoList\\Models\\Todo.cs",
+              "RelativeToolTip": "TodoList\\TodoList\\Models\\Todo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAASwA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:11:22.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoList.razor",
+              "DocumentMoniker": "C:\\Users\\edson.meira\\Desktop\\TodoList\\TodoList\\TodoList\\Components\\Pages\\TodoList.razor",
+              "RelativeDocumentMoniker": "TodoList\\TodoList\\Components\\Pages\\TodoList.razor",
+              "ToolTip": "C:\\Users\\edson.meira\\Desktop\\TodoList\\TodoList\\TodoList\\Components\\Pages\\TodoList.razor",
+              "RelativeToolTip": "TodoList\\TodoList\\Components\\Pages\\TodoList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T17:04:44.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\edson.meira\\Desktop\\TodoList\\TodoList\\TodoList\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "TodoList\\TodoList\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\edson.meira\\Desktop\\TodoList\\TodoList\\TodoList\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "TodoList\\TodoList\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T17:18:25.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\edson.meira\\Desktop\\TodoList\\TodoList\\TodoList\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "TodoList\\TodoList\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\edson.meira\\Desktop\\TodoList\\TodoList\\TodoList\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "TodoList\\TodoList\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T17:35:04.427Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
