@@ -3,28 +3,48 @@
 @using global::TodoList.Models
 @using MudBlazor
 
-<MudStack Direction="Row" JustifyContent="SpaceBetween" Class="mb-4">
-  <MudText Typo="Typo.h4" GutterBottom="true">Lista de Tarefas</MudText>
-  <MudButton Variant="Variant.Filled" Color="Color.Primary" StartIcon="@Icons.Material.Filled.Refresh"
-    OnClick="ReloadTasks">
-    Recarregar
-  </MudButton>
-</MudStack>
 
-<FormTodo />
+<MudItem xs="12">
+    <MudGrid>
+        <MudPaper Class="pa-4" Style="border-radius:12px;">
+
+            <MudStack Direction="Row" JustifyContent="SpaceBetween" Class="mb-4">
+                <!-- Título -->
+                <MudText Typo="Typo.h4" GutterBottom="true" Class="font-weight-bold">
+                    Lista de Tarefas
+                </MudText>                
+
+                <!-- Botão Recarregar estilizado igual aos botões Salvar/Cancelar -->
+                <MudButton Variant="Variant.Filled" Color="Color.Success" StartIcon="@Icons.Material.Filled.Refresh"
+                           OnClick="ReloadTasks"
+                           Style="border-radius:8px; padding:10px 24px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); font-weight:500; width:320%;">
+                    Recarregar
+                </MudButton>
+            </MudStack>
+
+        </MudPaper>
+    </MudGrid>
+</MudItem>
+
+
+
+
+<FormTodo EditedTodo="@null" />
 
 
 <MudTable T="Todo" Items="@elements" Hover="true" Breakpoint="Breakpoint.Sm" Elevation="1">
-    <HeaderContent>
-        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Concluída</MudTh>
-        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">ID</MudTh>
-        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Data de Criação</MudTh>
-        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Título</MudTh>
-        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Descrição</MudTh>
-        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Prioridade</MudTh>
-        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Status</MudTh>
-        <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Ações</MudTh>
-    </HeaderContent>
+  <HeaderContent>
+    <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Concluída</MudTh>
+    <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">ID</MudTh>
+    <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Data de Criação
+    </MudTh>
+    <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Título</MudTh>
+    <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Descrição</MudTh>
+    <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Prioridade
+    </MudTh>
+    <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Status</MudTh>
+    <MudTh Style="font-weight:bold; font-size:16px; background-color:#333; color:white; padding:12px;">Ações</MudTh>
+  </HeaderContent>
 
 
 

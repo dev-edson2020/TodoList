@@ -1041,10 +1041,10 @@ C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\TodoList.Client.pdb
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\ref\TodoList.Client.dll
 C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\TodoList.Client.sourcelink.json
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.bf6op0vtly.wasm
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.6c0ecuirj2.pdb
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.bf6op0vtly.wasm.gz
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.6c0ecuirj2.pdb.gz
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\09r5gthd8v-bf6op0vtly.gz
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\ap1i1hs1ge-6c0ecuirj2.gz
-C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\bx6fj19msk-337wzvrq3w.gz
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.lzizonz032.wasm
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.ita3bncq1s.pdb
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.lzizonz032.wasm.gz
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\bin\Debug\net9.0\wwwroot\_framework\TodoList.Client.ita3bncq1s.pdb.gz
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\09r5gthd8v-lzizonz032.gz
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\ap1i1hs1ge-ita3bncq1s.gz
+C:\Users\edson.meira\Desktop\TodoList\TodoList\TodoList.Client\obj\Debug\net9.0\compressed\bx6fj19msk-3s2a8frdub.gz

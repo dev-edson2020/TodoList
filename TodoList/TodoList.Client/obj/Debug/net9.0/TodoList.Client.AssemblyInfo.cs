@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TodoList.Client")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+687fbfc89d240843ce85bbfd181883526756e588")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57f768449f6c0285f52de4028b2590eb2a3e29fa")]
 [assembly: System.Reflection.AssemblyProductAttribute("TodoList.Client")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TodoList.Client")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
